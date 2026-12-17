@@ -1,0 +1,12 @@
+{
+  "n": 3993,
+  "published_n": 3995,
+  "mean_es_minus_en": 0.27995742549461555,
+  "published_gap": 0.28,
+  "r": 0.8745621779374566,
+  "published_r": 0.87,
+  "all_three_matches": 4,
+  "medians_above_5": 24,
+  "es_unique": 3993,
+  "en_unique": 3671
+}
